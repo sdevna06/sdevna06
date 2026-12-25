@@ -1,4 +1,4 @@
-<img width="2000" height="600" alt="image" src="https://github.com/user-attachments/assets/dfd0e704-b272-4a18-85c1-d0c175b2741d" /><p align="center"><img src="./banner.svg" width="100%" alt="Devna S. From a sensor reading to the screen you see it on."></p>
+<img width="2000" height="600" alt="image" src="https://github.com/user-attachments/assets/dfd0e704-b272-4a18-85c1-d0c175b2741d" />
 
 <p align="center">
 <b>Electronics and Computer Engineering</b>, VIT Chennai &nbsp;·&nbsp; <b>Data Science and Applications</b>, IIT Madras
